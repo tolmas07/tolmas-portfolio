@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио — Проекты Толмаса Муртазоева | Веб-разработка</title>
+    <meta name="description" content="Портфолио проектов Толмаса Муртазоева: лендинги, корпоративные сайты, интернет-магазины, веб-приложения. Более 120 реализованных проектов.">
+    <link rel="canonical" href="https://tolmas07.github.io/pages/portfolio.html">
+    <link rel="icon" type="image/svg+xml" href="../images/portrait.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="../index.html" class="logo"><span class="logo-icon">T</span><span class="logo-text">Толмас</span></a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html" class="nav-link">Главная</a></li>
+                <li><a href="services.html" class="nav-link">Услуги</a></li>
+                <li><a href="portfolio.html" class="nav-link active">Портфолио</a></li>
+                <li><a href="about.html" class="nav-link">Обо мне</a></li>
+                <li><a href="blog.html" class="nav-link">Блог</a></li>
+                <li><a href="contact.html" class="nav-link nav-cta">Связаться</a></li>
+            </ul>
+            <button class="burger" id="burger" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <span class="section-tag">Портфолио</span>
+                <h1 class="page-title">Мои <span class="text-gradient">проекты</span></h1>
+                <p class="page-description">Более 120 реализованных проектов для бизнеса любого масштаба — от стартапов до крупных компаний</p>
+            </div>
+        </section>
+
+        <section class="portfolio-page">
+            <div class="container">
+                <div class="portfolio-filters">
+                    <button class="filter-btn active" data-filter="all">Все проекты</button>
+                    <button class="filter-btn" data-filter="landing">Лендинги</button>
+                    <button class="filter-btn" data-filter="corporate">Корпоративные</button>
+                    <button class="filter-btn" data-filter="ecommerce">Интернет-магазины</button>
+                    <button class="filter-btn" data-filter="webapp">Веб-приложения</button>
+                </div>
+                
+                <div class="portfolio-page-grid">
+                    <article class="portfolio-card" data-category="corporate">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <span class="material-symbols-outlined">business</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <a href="#" class="portfolio-view">Подробнее</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Корпоративный сайт</span>
+                            <h3 class="portfolio-title">IT-компания "Технологии Будущего"</h3>
+                            <p class="portfolio-excerpt">Многостраничный сайт с каталогом услуг, портфолио и системой онлайн-записи на консультацию</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="portfolio-card" data-category="ecommerce">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <span class="material-symbols-outlined">shopping_bag</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <a href="#" class="portfolio-view">Подробнее</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Интернет-магазин</span>
+                            <h3 class="portfolio-title">Магазин одежды "Стрим"</h3>
+                            <p class="portfolio-excerpt">Полнофункциональный E-Commerce с каталогом, корзиной и интеграцией с платёжной системой</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">Stripe</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="portfolio-card" data-category="landing">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <span class="material-symbols-outlined">restaurant</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <a href="#" class="portfolio-view">Подробнее</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Лендинг</span>
+                            <h3 class="portfolio-title">Ресторан "Итальянский Дворик"</h3>
+                            <p class="portfolio-excerpt">Стильный лендинг с онлайн-меню, галереей и системой бронирования столов</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">HTML/CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">GSAP</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="portfolio-card" data-category="webapp">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <span class="material-symbols-outlined">analytics</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <a href="#" class="portfolio-view">Подробнее</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Веб-приложение</span>
+                            <h3 class="portfolio-title">CRM-система для агентства</h3>
+                            <p class="portfolio-excerpt">Панель управления клиентами, задачами и проектами с аналитикой и отчётами</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">Firebase</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="portfolio-card" data-category="landing">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <span class="material-symbols-outlined">fitness_center</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <a href="#" class="portfolio-view">Подробнее</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Лендинг</span>
+                            <h3 class="portfolio-title">Фитнес-клуб "Энергия"</h3>
+                            <p class="portfolio-excerpt">Энергичный лендинг с расписанием тренировок, абонементами и онлайн-записью</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">HTML/CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="portfolio-card" data-category="corporate">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <span class="material-symbols-outlined">apartment</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <a href="#" class="portfolio-view">Подробнее</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Корпоративный сайт</span>
+                            <h3 class="portfolio-title">Строительная компания "Основа"</h3>
+                            <p class="portfolio-excerpt">Корпоративный сайт с каталогом объектов, калькулятором стоимости и формой заявки</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">Хотите такой же сайт?</h2>
+                    <p class="cta-description">Обсудим ваш проект и создадим сайт, который привлечёт клиентов</p>
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="btn btn-primary btn-large">
+                            <span>Обсудить проект</span>
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Толмас Муртазоев. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        // Portfolio filter
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const portfolioCards = document.querySelectorAll('.portfolio-card');
+            
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Remove active class from all buttons
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    // Add active class to clicked button
+                    btn.classList.add('active');
+                    
+                    const filter = btn.dataset.filter;
+                    
+                    portfolioCards.forEach(card => {
+                        if (filter === 'all' || card.dataset.category === filter) {
+                            card.style.display = 'block';
+                            gsap.from(card, {
+                                opacity: 0,
+                                y: 20,
+                                duration: 0.5,
+                                ease: 'power2.out'
+                            });
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

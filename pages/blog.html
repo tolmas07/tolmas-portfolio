@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Блог — Статьи о веб-разработке и дизайне | Толмас Муртазоев</title>
+    <meta name="description" content="Блог о веб-разработке, дизайне и продвижении сайтов. Полезные статьи, кейсы и советы от профессионального разработчика из Минска.">
+    <link rel="canonical" href="https://tolmas07.github.io/pages/blog.html">
+    <link rel="icon" type="image/svg+xml" href="../images/portrait.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="../index.html" class="logo"><span class="logo-icon">T</span><span class="logo-text">Толмас</span></a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html" class="nav-link">Главная</a></li>
+                <li><a href="services.html" class="nav-link">Услуги</a></li>
+                <li><a href="portfolio.html" class="nav-link">Портфолио</a></li>
+                <li><a href="about.html" class="nav-link">Обо мне</a></li>
+                <li><a href="blog.html" class="nav-link active">Блог</a></li>
+                <li><a href="contact.html" class="nav-link nav-cta">Связаться</a></li>
+            </ul>
+            <button class="burger" id="burger" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <span class="section-tag">Блог</span>
+                <h1 class="page-title">Статьи о <span class="text-gradient">веб-разработке</span></h1>
+                <p class="page-description">Полезные советы, кейсы и новости из мира веб-разработки и дизайна</p>
+            </div>
+        </section>
+
+        <section class="blog-page">
+            <div class="container">
+                <div class="blog-grid">
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <span class="material-symbols-outlined">speed</span>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-category">Оптимизация</span>
+                                <span>15 июля 2026</span>
+                            </div>
+                            <h3 class="blog-title">Как ускорить загрузку сайта: 10 простых советов</h3>
+                            <p class="blog-excerpt">Скорость загрузки сайта напрямую влияет на конверсию и позиции в поисковиках. Рассказываю о проверенных методах оптимизации.</p>
+                            <a href="#" class="blog-link">
+                                Читать далее <span class="material-symbols-outlined">arrow_forward</span>
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <span class="material-symbols-outlined">phone_iphone</span>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-category">Дизайн</span>
+                                <span>10 июля 2026</span>
+                            </div>
+                            <h3 class="blog-title">Mobile-first подход: почему это важно в 2026 году</h3>
+                            <p class="blog-excerpt">Более 60% трафика приходит с мобильных устройств. Как создавать сайты, которые идеально работают на смартфонах.</p>
+                            <a href="#" class="blog-link">
+                                Читать далее <span class="material-symbols-outlined">arrow_forward</span>
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <span class="material-symbols-outlined">search</span>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-category">SEO</span>
+                                <span>5 июля 2026</span>
+                            </div>
+                            <h3 class="blog-title">SEO для начинающих: что нужно знать каждому бизнесу</h3>
+                            <p class="blog-excerpt">Основы поисковой оптимизации, которые помогут вашему сайту попасть в топ Google и привлечь больше клиентов.</p>
+                            <a href="#" class="blog-link">
+                                Читать далее <span class="material-symbols-outlined">arrow_forward</span>
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <span class="material-symbols-outlined">palette</span>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-category">Дизайн</span>
+                                <span>28 июня 2026</span>
+                            </div>
+                            <h3 class="blog-title">Цветовые палитры для сайтов: как выбрать правильные цвета</h3>
+                            <p class="blog-excerpt">Цвета влияют на восприятие бренда и поведение пользователей. Как создать гармоничную палитру для вашего сайта.</p>
+                            <a href="#" class="blog-link">
+                                Читать далее <span class="material-symbols-outlined">arrow_forward</span>
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <span class="material-symbols-outlined">code</span>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-category">Разработка</span>
+                                <span>20 июня 2026</span>
+                            </div>
+                            <h3 class="blog-title">React vs Vue.js: что выбрать для вашего проекта</h3>
+                            <p class="blog-excerpt">Сравниваем два популярных фреймворка: производительность, экосистема,.learning curve и реальные кейсы применения.</p>
+                            <a href="#" class="blog-link">
+                                Читать далее <span class="material-symbols-outlined">arrow_forward</span>
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <span class="material-symbols-outlined">shopping_cart</span>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-category">E-Commerce</span>
+                                <span>15 июня 2026</span>
+                            </div>
+                            <h3 class="blog-title">Как создать интернет-магазин, который будет продавать</h3>
+                            <p class="blog-excerpt">Не просто красивый каталог, а инструмент для продаж. UX, конверсия, доверие — что действительно важно для E-Commerce.</p>
+                            <a href="#" class="blog-link">
+                                Читать далее <span class="material-symbols-outlined">arrow_forward</span>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">Есть вопросы по вашему проекту?</h2>
+                    <p class="cta-description">Получите бесплатную консультацию от профессионального разработчика</p>
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="btn btn-primary btn-large">
+                            <span>Задать вопрос</span>
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Толмас Муртазоев. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

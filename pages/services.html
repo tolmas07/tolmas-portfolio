@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Услуги — Веб-разработка, Обслуживание сайтов, UI/UX дизайн | Толмас Муртазоев</title>
+    <meta name="description" content="Профессиональные услуги веб-разработки: создание лендингов, корпоративных сайтов, интернет-магазинов. Обслуживание сайтов и UI/UX дизайн в Минске, Беларусь.">
+    <meta name="keywords" content="создание сайтов, веб-разработка, лендинги, корпоративные сайты, интернет-магазины, обслуживание сайтов, UI/UX дизайн, Минск, Беларусь">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tolmas07.github.io/pages/services.html">
+    <meta property="og:title" content="Услуги — Веб-разработка и обслуживание сайтов">
+    <meta property="og:description" content="Профессиональные услуги веб-разработки: создание сайтов любой сложности и их обслуживание.">
+    
+    <!-- Canonical -->
+    <link rel="canonical" href="https://tolmas07.github.io/pages/services.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../images/portrait.svg">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">T</span>
+                <span class="logo-text">Толмас</span>
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html" class="nav-link">Главная</a></li>
+                <li><a href="services.html" class="nav-link active">Услуги</a></li>
+                <li><a href="portfolio.html" class="nav-link">Портфолио</a></li>
+                <li><a href="about.html" class="nav-link">Обо мне</a></li>
+                <li><a href="blog.html" class="nav-link">Блог</a></li>
+                <li><a href="contact.html" class="nav-link nav-cta">Связаться</a></li>
+            </ul>
+            
+            <button class="burger" id="burger" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="container">
+                <span class="section-tag">Услуги</span>
+                <h1 class="page-title">Профессиональные услуги<br><span class="text-gradient">веб-разработки</span></h1>
+                <p class="page-description">Полный цикл создания и поддержки веб-сайтов — от идеи до запуска и дальнейшего развития</p>
+            </div>
+        </section>
+
+        <!-- Services Detail -->
+        <section class="services-detail">
+            <div class="container">
+                <!-- Landing Pages -->
+                <div class="service-detail-card" id="landing">
+                    <div class="service-detail-content">
+                        <span class="service-detail-number">01</span>
+                        <h2 class="service-detail-title">Лендинги</h2>
+                        <p class="service-detail-description">Одностраничные сайты, diseñados для максимальной конверсии. Идеальны для продажи одного продукта, услуги или для сбора заявок.</p>
+                        
+                        <div class="service-detail-features">
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>Высокая конверсия</h4>
+                                    <p>Каждый элемент оптимизирован для достижения цели — заявки, звонка или покупки</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>Быстрый запуск</h4>
+                                    <p>От идеи до готового сайта за 5-7 рабочих дней</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>Адаптивный дизайн</h4>
+                                    <p>Идеальное отображение на любых устройствах — от смартфона до 4K монитора</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>SEO-оптимизация</h4>
+                                    <p>Базовая настройка для продвижения в поисковых системах</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="service-detail-price">
+                            <span class="price-label">Стоимость от</span>
+                            <span class="price-value">300 BYN</span>
+                        </div>
+                    </div>
+                    <div class="service-detail-visual">
+                        <div class="service-preview landing-preview">
+                            <div class="preview-mockup">
+                                <div class="mockup-header"></div>
+                                <div class="mockup-hero"></div>
+                                <div class="mockup-content"></div>
+                                <div class="mockup-cta"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Corporate Websites -->
+                <div class="service-detail-card reverse" id="corporate">
+                    <div class="service-detail-content">
+                        <span class="service-detail-number">02</span>
+                        <h2 class="service-detail-title">Корпоративные сайты</h2>
+                        <p class="service-detail-description">Многостраничные сайты для компаний с подробным описанием услуг, портфолио, формами обратной связи и системой управления контентом.</p>
+                        
+                        <div class="service-detail-features">
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>Многостраничная структура</h4>
+                                    <p>Главная, услуги, портфолио, о компании, контакты — до 20+ страниц</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>CMS для управления</h4>
+                                    <p>Удобная панель для редактирования контента без программиста</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>Формы обратной связи</h4>
+                                    <p>Заявки, обратный звонок, онлайн-консультация — любые формы для сбора лидов</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>Интеграция с CRM</h4>
+                                    <p>Автоматическая передача заявок в вашу CRM-систему</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="service-detail-price">
+                            <span class="price-label">Стоимость от</span>
+                            <span class="price-value">800 BYN</span>
+                        </div>
+                    </div>
+                    <div class="service-detail-visual">
+                        <div class="service-preview corporate-preview">
+                            <div class="preview-mockup multi-page">
+                                <div class="mockup-page main"></div>
+                                <div class="mockup-page secondary"></div>
+                                <div class="mockup-page tertiary"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- E-Commerce -->
+                <div class="service-detail-card" id="ecommerce">
+                    <div class="service-detail-content">
+                        <span class="service-detail-number">03</span>
+                        <h2 class="service-detail-title">Интернет-магазины</h2>
+                        <p class="service-detail-description">Полнофункциональные E-Commerce решения с каталогом товаров, корзиной, системой оплаты и управления заказами.</p>
+                        
+                        <div class="service-detail-features">
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>Каталог товаров</h4>
+                                    <p>Удобная навигация, фильтры, поиск, сортировка по цене и характеристикам</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>Корзина и оплата</h4>
+                                    <p>Интеграция с банковскими картами, электронными кошельками и терминалами</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>Управление заказами</h4>
+                                    <p>Личный кабинет, статусы заказов, уведомления клиентов по email/SMS</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>Аналитика продаж</h4>
+                                    <p>Статистика заказов, конверсии, популярные товары — все для роста бизнеса</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="service-detail-price">
+                            <span class="price-label">Стоимость от</span>
+                            <span class="price-value">1500 BYN</span>
+                        </div>
+                    </div>
+                    <div class="service-detail-visual">
+                        <div class="service-preview ecommerce-preview">
+                            <div class="preview-mockup store">
+                                <div class="mockup-sidebar"></div>
+                                <div class="mockup-products">
+                                    <div class="product-item"></div>
+                                    <div class="product-item"></div>
+                                    <div class="product-item"></div>
+                                    <div class="product-item"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Maintenance -->
+                <div class="service-detail-card reverse" id="maintenance">
+                    <div class="service-detail-content">
+                        <span class="service-detail-number">04</span>
+                        <h2 class="service-detail-title">Обслуживание сайтов</h2>
+                        <p class="service-detail-description">Профессиональная поддержка существующих сайтов: обновления, исправления, оптимизация и мониторинг безопасности.</p>
+                        
+                        <div class="service-detail-features">
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>Ежемесячная поддержка</h4>
+                                    <p>Регулярные обновления CMS, плагинов и модулей</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>Обновление контента</h4>
+                                    <p>Добавление новой информации, изменение текстов и изображений</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>Мониторинг безопасности</h4>
+                                    <p>Защита от вирусов, взлома и спама, резервное копирование</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>Техническая поддержка</h4>
+                                    <p>Оперативное исправление ошибок и решение любых технических вопросов</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="service-detail-price">
+                            <span class="price-label">Стоимость от</span>
+                            <span class="price-value">100 BYN/мес</span>
+                        </div>
+                    </div>
+                    <div class="service-detail-visual">
+                        <div class="service-preview maintenance-preview">
+                            <div class="preview-mockup dashboard">
+                                <div class="mockup-stats">
+                                    <div class="stat-box"></div>
+                                    <div class="stat-box"></div>
+                                    <div class="stat-box"></div>
+                                </div>
+                                <div class="mockup-chart"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- UI/UX Design -->
+                <div class="service-detail-card" id="uiux">
+                    <div class="service-detail-content">
+                        <span class="service-detail-number">05</span>
+                        <h2 class="service-detail-title">UI/UX Дизайн</h2>
+                        <p class="service-detail-description">Проектирование пользовательских интерфейсов, которые не только выглядят красиво, но и решают бизнес-задачи.</p>
+                        
+                        <div class="service-detail-features">
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>Исследование пользователей</h4>
+                                    <p>Анализ аудитории, конкурентов и поведения пользователей</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>Прототипирование</h4>
+                                    <p>Интерактивные прототипы для тестирования идей до начала разработки</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>Визуальный дизайн</h4>
+                                    <p>Дизайн-системы, макеты всех состояний, анимации и микро-взаимодействия</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <span class="material-symbols-outlined">check_circle</span>
+                                <div>
+                                    <h4>Дизайн для разработки</h4>
+                                    <p>Готовые макеты с точными размерами, цветами и спецификациями для фронтенда</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="service-detail-price">
+                            <span class="price-label">Стоимость от</span>
+                            <span class="price-value">500 BYN</span>
+                        </div>
+                    </div>
+                    <div class="service-detail-visual">
+                        <div class="service-preview uiux-preview">
+                            <div class="preview-mockup design">
+                                <div class="mockup-wireframe"></div>
+                                <div class="mockup-colors">
+                                    <div class="color-dot" style="background: #148cd4"></div>
+                                    <div class="color-dot" style="background: #81bff4"></div>
+                                    <div class="color-dot" style="background: #043474"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="process-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Процесс</span>
+                    <h2 class="section-title">Как я работаю</h2>
+                    <p class="section-description">Прозрачный процесс на каждом этапе — вы всегда знаете, что происходит с вашим проектом</p>
+                </div>
+                
+                <div class="process-steps">
+                    <div class="process-step">
+                        <div class="step-number">01</div>
+                        <div class="step-content">
+                            <h3>Бриф и анализ</h3>
+                            <p>Обсуждаем ваши цели, аудиторию и конкурентов. Анализирую лучшие решения в вашей нише.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step">
+                        <div class="step-number">02</div>
+                        <div class="step-content">
+                            <h3>Прототип</h3>
+                            <p>Создаю структуру сайта и интерактивный прототип. Вы видите результат до начала разработки.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step">
+                        <div class="step-number">03</div>
+                        <div class="step-content">
+                            <h3>Дизайн</h3>
+                            <p>Разрабатываю визуальный стиль, цветовую палитру и макеты всех страниц.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step">
+                        <div class="step-number">04</div>
+                        <div class="step-content">
+                            <h3>Разработка</h3>
+                            <p>Верстаю сайт с нуля, реализую все функции и анимации. Тестирую на всех устройствах.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step">
+                        <div class="step-number">05</div>
+                        <div class="step-content">
+                            <h3>Запуск</h3>
+                            <p>Настраиваю хостинг, домен, SSL-сертификат. Проверяю все формы и функции.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step">
+                        <div class="step-number">06</div>
+                        <div class="step-content">
+                            <h3>Поддержка</h3>
+                            <p>После запуска я на связи для любых вопросов. Предлагаю пакеты обслуживания.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Вопросы</span>
+                    <h2 class="section-title">Часто задаваемые вопросы</h2>
+                </div>
+                
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Сколько времени занимает создание сайта?</span>
+                            <span class="material-symbols-outlined">expand_more</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Сроки зависят от сложности проекта: лендинг — 5-7 дней, корпоративный сайт — 2-3 недели, интернет-магазин — 3-6 недель. Точные сроки обсуждаем после брифа.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Вы работаете с клиентами из других городов?</span>
+                            <span class="material-symbols-outlined">expand_more</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Да, я работаю с клиентами по всему миру. Все коммуникации ведутся удалённо через мессенджеры, email или видеозвонки.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Что входит в обслуживание сайта?</span>
+                            <span class="material-symbols-outlined">expand_more</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Обновления CMS и плагинов, резервное копирование, мониторинг безопасности, обновление контента, исправление ошибок и техническая поддержка.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Можно ли внести правки после запуска?</span>
+                            <span class="material-symbols-outlined">expand_more</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Конечно! Я предоставляю гарантию на все работы. Небольшие правки входят в стоимость, сложные доработки обсуждаются отдельно.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Какие способы оплаты вы принимаете?</span>
+                            <span class="material-symbols-outlined">expand_more</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Банковский перевод, электронные деньги, наличные. Оплата поэтапная: 50% предоплата, 50% после сдачи проекта.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">Готовы начать проект?</h2>
+                    <p class="cta-description">Бесплатная консультация по вашему проекту. Обсудим задачи, сроки и бюджет.</p>
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="btn btn-primary btn-large">
+                            <span>Получить бесплатную консультацию</span>
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                        </a>
+                        <a href="https://t.me/tolmas_prvt" target="_blank" class="btn btn-outline btn-large">
+                            <span>Написать в Telegram</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="logo">
+                        <span class="logo-icon">T</span>
+                        <span class="logo-text">Толмас</span>
+                    </a>
+                    <p class="footer-description">Full-Stack разработчик и UI/UX дизайнер. Создаю сайты, которые приносят прибыль.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/tolmas_prvt/" target="_blank" aria-label="Instagram" class="social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 169.063 169.063" width="20" height="20" fill="currentColor">
+                                <path d="M122.407,0H46.654C20.929,0,0,20.93,0,46.655v75.752c0,25.726,20.929,46.655,46.654,46.655h75.752c25.727,0,46.656-20.93,46.656-46.655V46.655C169.063,20.93,148.134,0,122.407,0z M154.063,122.407c0,17.455-14.201,31.655-31.656,31.655H46.654c-17.452,0-31.655-14.201-31.655-31.655V46.655c0-17.454,14.203-31.656,31.655-31.656h75.752c17.455,0,31.656,14.201,31.656,31.656V122.407z"/>
+                            </svg>
+                        </a>
+                        <a href="https://t.me/tolmas_prvt" target="_blank" aria-label="Telegram" class="social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                                <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.287 5.906q-1.168.486-4.666 2.01-.567.225-.595.442c-.03.243.275.339.69.47l.175.055c.408.133.958.288 1.243.294q.39.01.868-.32 3.269-2.206 3.374-2.23c.05-.012.12-.026.166.016s.042.12.037.141c-.03.129-1.227 1.241-1.846 1.817-.193.18-.33.307-.358.336a8 8 0 0 1-.188.186c-.38.366-.664.64.015 1.088.327.216.589.393.85.571.284.194.568.387.936.629q.14.092.27.187c.331.236.63.448.997.414.214-.02.435-.22.547-.82.265-1.417.786-4.486.906-5.751a1.4 1.4 0 0 0-.013-.315.34.34 0 0 0-.114-.217.53.53 0 0 0-.31-.093c-.3.005-.763.166-2.984 1.09"/>
+                            </svg>
+                        </a>
+                        <a href="mailto:tolmasofficial@gmail.com" aria-label="Email" class="social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                                <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-title">Навигация</h4>
+                    <ul>
+                        <li><a href="../index.html">Главная</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="portfolio.html">Портфолио</a></li>
+                        <li><a href="about.html">Обо мне</a></li>
+                        <li><a href="blog.html">Блог</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-title">Услуги</h4>
+                    <ul>
+                        <li><a href="#landing">Лендинги</a></li>
+                        <li><a href="#corporate">Корпоративные сайты</a></li>
+                        <li><a href="#ecommerce">Интернет-магазины</a></li>
+                        <li><a href="#maintenance">Обслуживание</a></li>
+                        <li><a href="#uiux">UI/UX дизайн</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-title">Контакты</h4>
+                    <ul>
+                        <li>
+                            <span class="material-symbols-outlined">mail</span>
+                            <a href="mailto:tolmasofficial@gmail.com">tolmasofficial@gmail.com</a>
+                        </li>
+                        <li>
+                            <span class="material-symbols-outlined">location_on</span>
+                            <span>Минск, Беларусь</span>
+                        </li>
+                        <li>
+                            <span class="material-symbols-outlined">schedule</span>
+                            <span>Пн-Вс: 9:00 - 21:00</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Толмас Муртазоев. Все права защищены.</p>
+                <p class="footer-credit">Создано с <span class="text-gradient">любовью</span> к коду</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/main.js"></script>
+    <script src="../js/pages.js"></script>
+</body>
+</html>

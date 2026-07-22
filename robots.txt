@@ -1,0 +1,16 @@
+# Robots.txt for tolmas07.github.io
+# https://tolmas07.github.io/
+
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://tolmas07.github.io/sitemap.xml
+
+# Disallow admin areas
+Disallow: /admin/
+Disallow: /config.js
+
+# Crawl-delay (optional, not supported by all crawlers)
+# Crawl-delay: 1

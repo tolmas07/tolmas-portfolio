@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Толмас Муртазоев — Веб-разработчик и UI/UX Дизайнер | Создание сайтов в Минске</title>
+    <meta name="description" content="Профессиональная веб-разработка и создание сайтов в Минске, Беларусь. Лендинги, корпоративные сайты, веб-приложения, обслуживание сайтов. 4+ года опыта, 120+ проектов.">
+    <meta name="keywords" content="веб-разработчик Минск, создание сайтов Беларусь, разработка лендингов, обслуживание сайтов, UI/UX дизайнер, freelance web developer, corporate website development">
+    <meta name="author" content="Толмас Муртазоев">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tolmas07.github.io/">
+    <meta property="og:title" content="Толмас Муртазоев — Веб-разработчик и UI/UX Дизайнер">
+    <meta property="og:description" content="Профессиональная веб-разработка и создание сайтов в Минске. Лендинги, корпоративные сайты, веб-приложения, обслуживание сайтов.">
+    <meta property="og:image" content="https://tolmas07.github.io/images/og-image.jpg">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Толмас Муртазоев — Веб-разработчик и UI/UX Дизайнер">
+    <meta name="twitter:description" content="Профессиональная веб-разработка и создание сайтов в Минске.">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://tolmas07.github.io/">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="images/portrait.svg">
+    
+    <!-- Schema.org Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Толмас Муртазоев",
+        "jobTitle": "Full-Stack Разработчик & UI/UX Дизайнер",
+        "url": "https://tolmas07.github.io/",
+        "email": "tolmasofficial@gmail.com",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Минск",
+            "addressCountry": "Беларусь"
+        },
+        "knowsAbout": ["Веб-разработка", "UI/UX дизайн", "React", "Node.js", "TypeScript", "Vue.js"],
+        "sameAs": [
+            "https://www.instagram.com/tolmas_prvt/",
+            "https://t.me/tolmas_prvt"
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Толмас Муртазоев — Веб-разработка",
+        "description": "Профессиональная веб-разработка и обслуживание сайтов в Минске",
+        "url": "https://tolmas07.github.io/",
+        "telephone": "",
+        "email": "tolmasofficial@gmail.com",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Минск",
+            "addressCountry": "BY"
+        },
+        "priceRange": "$$",
+        "openingHours": "Mo-Su 09:00-21:00"
+    }
+    </script>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="/" class="logo">
+                <span class="logo-icon">T</span>
+                <span class="logo-text">Толмас</span>
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="/" class="nav-link active">Главная</a></li>
+                <li><a href="pages/services.html" class="nav-link">Услуги</a></li>
+                <li><a href="pages/portfolio.html" class="nav-link">Портфолио</a></li>
+                <li><a href="pages/about.html" class="nav-link">Обо мне</a></li>
+                <li><a href="pages/blog.html" class="nav-link">Блог</a></li>
+                <li><a href="pages/contact.html" class="nav-link nav-cta">Связаться</a></li>
+            </ul>
+            
+            <button class="burger" id="burger" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-badge">
+                        <span class="material-symbols-outlined">verified</span>
+                        Доступен для проектов
+                    </span>
+                    <h1 class="hero-title">
+                        Создаю <span class="text-gradient">сайты</span>, которые приносят прибыль
+                    </h1>
+                    <p class="hero-description">
+                        Full-Stack разработчик и UI/UX дизайнер из Минска. Помогаю бизнесу расти через профессиональные веб-сайты, которые привлекают клиентов и увеличивают продажи.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="pages/contact.html" class="btn btn-primary">
+                            <span>Обсудить проект</span>
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                        </a>
+                        <a href="pages/portfolio.html" class="btn btn-secondary">
+                            <span>Посмотреть работы</span>
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">4+</span>
+                            <span class="stat-label">года опыта</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">120+</span>
+                            <span class="stat-label">проектов</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100+</span>
+                            <span class="stat-label">клиентов</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-glow"></div>
+                        <img src="images/portrait.svg" alt="Толмас Муртазоев — Веб-разработчик" class="hero-image" loading="eager">
+                    </div>
+                    <div class="hero-float-card card-1">
+                        <span class="material-symbols-outlined">code</span>
+                        <span>React / Vue / Node</span>
+                    </div>
+                    <div class="hero-float-card card-2">
+                        <span class="material-symbols-outlined">palette</span>
+                        <span>UI/UX Дизайн</span>
+                    </div>
+                    <div class="hero-float-card card-3">
+                        <span class="material-symbols-outlined">speed</span>
+                        <span>Быстрая загрузка</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-bg-gradient"></div>
+        </section>
+
+        <!-- Services Preview Section -->
+        <section class="services-preview" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Услуги</span>
+                    <h2 class="section-title">Что я могу сделать для вашего бизнеса</h2>
+                    <p class="section-description">Полный цикл веб-разработки — от идеи до запуска и поддержки</p>
+                </div>
+                
+                <div class="services-grid">
+                    <div class="service-card" data-service="landing">
+                        <div class="service-icon">
+                            <span class="material-symbols-outlined">web</span>
+                        </div>
+                        <h3 class="service-title">Лендинги</h3>
+                        <p class="service-description">Одностраничные сайты для продажи одного продукта или услуги. Высокая конверсия и быстрый запуск.</p>
+                        <ul class="service-features">
+                            <li>До 100% конверсия</li>
+                            <li>Запуск за 5-7 дней</li>
+                            <li>Адаптивный дизайн</li>
+                        </ul>
+                        <a href="pages/services.html" class="service-link">
+                            Подробнее <span class="material-symbols-outlined">arrow_forward</span>
+                        </a>
+                    </div>
+                    
+                    <div class="service-card featured" data-service="corporate">
+                        <div class="service-icon">
+                            <span class="material-symbols-outlined">business</span>
+                        </div>
+                        <h3 class="service-title">Корпоративные сайты</h3>
+                        <p class="service-description">Многостраничные сайты для компаний с каталогом услуг, портфолио и формами обратной связи.</p>
+                        <ul class="service-features">
+                            <li>До 20+ страниц</li>
+                            <li>CMS для управления</li>
+                            <li>SEO-оптимизация</li>
+                        </ul>
+                        <a href="pages/services.html" class="service-link">
+                            Подробнее <span class="material-symbols-outlined">arrow_forward</span>
+                        </a>
+                    </div>
+                    
+                    <div class="service-card" data-service="ecommerce">
+                        <div class="service-icon">
+                            <span class="material-symbols-outlined">shopping_cart</span>
+                        </div>
+                        <h3 class="service-title">Интернет-магазины</h3>
+                        <p class="service-description">E-Commerce решения с каталогом, корзиной, оплатой и управлением заказами.</p>
+                        <ul class="service-features">
+                            <li>Интеграция с оплатой</li>
+                            <li>Управление товарами</li>
+                            <li>Аналитика продаж</li>
+                        </ul>
+                        <a href="pages/services.html" class="service-link">
+                            Подробнее <span class="material-symbols-outlined">arrow_forward</span>
+                        </a>
+                    </div>
+                    
+                    <div class="service-card" data-service="maintenance">
+                        <div class="service-icon">
+                            <span class="material-symbols-outlined">build</span>
+                        </div>
+                        <h3 class="service-title">Обслуживание сайтов</h3>
+                        <p class="service-description">Поддержка, обновления, исправления ошибок и оптимизация существующих сайтов.</p>
+                        <ul class="service-features">
+                            <li>Ежемесячная поддержка</li>
+                            <li>Обновление контента</li>
+                            <li>Мониторинг безопасности</li>
+                        </ul>
+                        <a href="pages/services.html" class="service-link">
+                            Подробнее <span class="material-symbols-outlined">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="services-cta">
+                    <a href="pages/services.html" class="btn btn-outline">
+                        Все услуги <span class="material-symbols-outlined">arrow_forward</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Preview Section -->
+        <section class="portfolio-preview" id="portfolio">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Портфолио</span>
+                    <h2 class="section-title">Последние проекты</h2>
+                    <p class="section-description">Реальные результаты для реальных бизнесов</p>
+                </div>
+                
+                <div class="portfolio-grid">
+                    <article class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <span class="material-symbols-outlined">web</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <a href="#" class="portfolio-view">Подробнее</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Веб-разработка</span>
+                            <h3 class="portfolio-title">Корпоративный сайт для IT-компании</h3>
+                            <p class="portfolio-excerpt">Многостраничный сайт с каталогом услуг и системой онлайн-записи</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <span class="material-symbols-outlined">shopping_cart</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <a href="#" class="portfolio-view">Подробнее</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">E-Commerce</span>
+                            <h3 class="portfolio-title">Интернет-магазин одежды</h3>
+                            <p class="portfolio-excerpt">Полнофункциональный магазин с оплатой и доставкой</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">Stripe</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <span class="material-symbols-outlined">restaurant</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <a href="#" class="portfolio-view">Подробнее</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Лендинг</span>
+                            <h3 class="portfolio-title">Лендинг для ресторана</h3>
+                            <p class="portfolio-excerpt">Стильный лендинг с онлайн-меню и бронированием столов</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">HTML/CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">GSAP</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="portfolio-cta">
+                    <a href="pages/portfolio.html" class="btn btn-outline">
+                        Все проекты <span class="material-symbols-outlined">arrow_forward</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Me Section -->
+        <section class="why-me" id="why-me">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Преимущества</span>
+                    <h2 class="section-title">Почему выбирают меня</h2>
+                    <p class="section-description">Я не просто делаю сайты — я решаю бизнес-задачи</p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <span class="material-symbols-outlined">speed</span>
+                        </div>
+                        <h3 class="feature-title">Быстрый старт</h3>
+                        <p class="feature-description">Лендинг за 5-7 дней, корпоративный сайт за 2-3 недели. Никаких бесконечных согласований.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <span class="material-symbols-outlined">devices</span>
+                        </div>
+                        <h3 class="feature-title">Адаптивный дизайн</h3>
+                        <p class="feature-description">Все сайты идеально выглядят на любых устройствах — от смартфона до 4K монитора.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <span class="material-symbols-outlined">trending_up</span>
+                        </div>
+                        <h3 class="feature-title">SEO с первого дня</h3>
+                        <p class="feature-description">Сайт оптимизирован для поисковиков сразу после запуска. Начните получать трафик сразу.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <span class="material-symbols-outlined">support_agent</span>
+                        </div>
+                        <h3 class="feature-title">Поддержка 24/7</h3>
+                        <p class="feature-description">После запуска я на связи для любых вопросов и исправлений. Ваш сайт всегда работает.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <span class="material-symbols-outlined">payments</span>
+                        </div>
+                        <h3 class="feature-title">Прозрачные цены</h3>
+                        <p class="feature-description">Фиксированная стоимость до начала работ. Никаких скрытых платежей и доплат.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <span class="material-symbols-outlined">verified</span>
+                        </div>
+                        <h3 class="feature-title">Гарантия качества</h3>
+                        <p class="feature-description">Сертифицированный разработчик. Проверенные технологии и лучшие практики.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials" id="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Отзывы</span>
+                    <h2 class="section-title">Что говорят клиенты</h2>
+                    <p class="section-description">Более 100 довольных клиентов по всему миру</p>
+                </div>
+                
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <span class="material-symbols-outlined">star</span>
+                            <span class="material-symbols-outlined">star</span>
+                            <span class="material-symbols-outlined">star</span>
+                            <span class="material-symbols-outlined">star</span>
+                            <span class="material-symbols-outlined">star</span>
+                        </div>
+                        <p class="testimonial-text">"Толмас создал для нашего кафе потрясающий сайт с онлайн-меню и системой бронирования. Заказы через сайт выросли на 40%!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <span class="material-symbols-outlined">person</span>
+                            </div>
+                            <div class="author-info">
+                                <span class="author-name">Анна К.</span>
+                                <span class="author-role">Владелец кафе "Уют"</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <span class="material-symbols-outlined">star</span>
+                            <span class="material-symbols-outlined">star</span>
+                            <span class="material-symbols-outlined">star</span>
+                            <span class="material-symbols-outlined">star</span>
+                            <span class="material-symbols-outlined">star</span>
+                        </div>
+                        <p class="testimonial-text">"Профессиональный подход и внимание к деталям. Сайт не только красивый, но и быстрый. Клиенты отмечают удобство."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <span class="material-symbols-outlined">person</span>
+                            </div>
+                            <div class="author-info">
+                                <span class="author-name">Михаил Л.</span>
+                                <span class="author-role">Директор IT-компании</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <span class="material-symbols-outlined">star</span>
+                            <span class="material-symbols-outlined">star</span>
+                            <span class="material-symbols-outlined">star</span>
+                            <span class="material-symbols-outlined">star</span>
+                            <span class="material-symbols-outlined">star</span>
+                        </div>
+                        <p class="testimonial-text">"Интернет-магазин запущен в срок и работает безупречно. Конверсия выше, чем у конкурентов. Рекомендую!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <span class="material-symbols-outlined">person</span>
+                            </div>
+                            <div class="author-info">
+                                <span class="author-name">Елена В.</span>
+                                <span class="author-role">Владелец интернет-магазина</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section" id="cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">Готовы начать проект?</h2>
+                    <p class="cta-description">Бесплатная консультация по вашему проекту. Обсудим задачи, сроки и бюджет.</p>
+                    <div class="cta-buttons">
+                        <a href="pages/contact.html" class="btn btn-primary btn-large">
+                            <span>Получить бесплатную консультацию</span>
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                        </a>
+                        <a href="https://t.me/tolmas_prvt" target="_blank" class="btn btn-outline btn-large">
+                            <span>Написать в Telegram</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="logo">
+                        <span class="logo-icon">T</span>
+                        <span class="logo-text">Толмас</span>
+                    </a>
+                    <p class="footer-description">Full-Stack разработчик и UI/UX дизайнер. Создаю сайты, которые приносят прибыль.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/tolmas_prvt/" target="_blank" aria-label="Instagram" class="social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 169.063 169.063" width="20" height="20" fill="currentColor">
+                                <path d="M122.407,0H46.654C20.929,0,0,20.93,0,46.655v75.752c0,25.726,20.929,46.655,46.654,46.655h75.752c25.727,0,46.656-20.93,46.656-46.655V46.655C169.063,20.93,148.134,0,122.407,0z M154.063,122.407c0,17.455-14.201,31.655-31.656,31.655H46.654c-17.452,0-31.655-14.201-31.655-31.655V46.655c0-17.454,14.203-31.656,31.655-31.656h75.752c17.455,0,31.656,14.201,31.656,31.656V122.407z"/>
+                                <path d="M84.531,40.97c-24.021,0-43.563,19.542-43.563,43.563c0,24.02,19.542,43.561,43.563,43.561c24.021,0,43.563-19.541,43.563-43.561C128.094,60.512,108.552,40.97,84.531,40.97z M84.531,113.093c-15.749,0-28.563-12.812-28.563-28.561c0-15.75,12.813-28.563,28.563-28.563s28.563,12.813,28.563,28.563C113.094,100.281,100.28,113.093,84.531,113.093z"/>
+                                <path d="M129.921,28.251c-2.89,0-5.729,1.17-7.77,3.22c-2.05,2.04-3.22,4.88-3.22,7.76c0,2.9,1.17,5.73,3.22,7.78c2.04,2.04,4.88,3.22,7.77,3.22c2.9,0,5.73-1.17,7.78-3.22c2.05-2.05,3.22-4.88,3.22-7.78c0-2.89-1.17-5.72-3.22-7.76C135.661,29.421,132.821,28.251,129.921,28.251z"/>
+                            </svg>
+                        </a>
+                        <a href="https://t.me/tolmas_prvt" target="_blank" aria-label="Telegram" class="social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                                <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.287 5.906q-1.168.486-4.666 2.01-.567.225-.595.442c-.03.243.275.339.69.47l.175.055c.408.133.958.288 1.243.294q.39.01.868-.32 3.269-2.206 3.374-2.23c.05-.012.12-.026.166.016s.042.12.037.141c-.03.129-1.227 1.241-1.846 1.817-.193.18-.33.307-.358.336a8 8 0 0 1-.188.186c-.38.366-.664.64.015 1.088.327.216.589.393.85.571.284.194.568.387.936.629q.14.092.27.187c.331.236.63.448.997.414.214-.02.435-.22.547-.82.265-1.417.786-4.486.906-5.751a1.4 1.4 0 0 0-.013-.315.34.34 0 0 0-.114-.217.53.53 0 0 0-.31-.093c-.3.005-.763.166-2.984 1.09"/>
+                            </svg>
+                        </a>
+                        <a href="mailto:tolmasofficial@gmail.com" aria-label="Email" class="social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                                <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-title">Навигация</h4>
+                    <ul>
+                        <li><a href="/">Главная</a></li>
+                        <li><a href="pages/services.html">Услуги</a></li>
+                        <li><a href="pages/portfolio.html">Портфолио</a></li>
+                        <li><a href="pages/about.html">Обо мне</a></li>
+                        <li><a href="pages/blog.html">Блог</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-title">Услуги</h4>
+                    <ul>
+                        <li><a href="pages/services.html#landing">Лендинги</a></li>
+                        <li><a href="pages/services.html#corporate">Корпоративные сайты</a></li>
+                        <li><a href="pages/services.html#ecommerce">Интернет-магазины</a></li>
+                        <li><a href="pages/services.html#maintenance">Обслуживание</a></li>
+                        <li><a href="pages/services.html#uiux">UI/UX дизайн</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-title">Контакты</h4>
+                    <ul>
+                        <li>
+                            <span class="material-symbols-outlined">mail</span>
+                            <a href="mailto:tolmasofficial@gmail.com">tolmasofficial@gmail.com</a>
+                        </li>
+                        <li>
+                            <span class="material-symbols-outlined">location_on</span>
+                            <span>Минск, Беларусь</span>
+                        </li>
+                        <li>
+                            <span class="material-symbols-outlined">schedule</span>
+                            <span>Пн-Вс: 9:00 - 21:00</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Толмас Муртазоев. Все права защищены.</p>
+                <p class="footer-credit">Создано с <span class="text-gradient">любовью</span> к коду</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
